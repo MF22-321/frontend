@@ -19,8 +19,8 @@ class AddDriverPage extends StatelessWidget {
                   Color(0xFF737373),
                   Color(0xFFBABABA),
                 ],
-                begin: Alignment.topCenter,
-                end: Alignment.bottomCenter,
+                begin: Alignment.centerLeft,
+                end: Alignment.centerRight,
               ),
             ),
           ),
@@ -31,7 +31,7 @@ class AddDriverPage extends StatelessWidget {
               Expanded(
                 flex: 1,
                 child: Padding(
-                  padding: EdgeInsets.all(40.w),
+                  padding: EdgeInsets.all(30.w),
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [

@@ -15,7 +15,7 @@ class _BootPageState extends State<BootPage> {
   void initState() {
     super.initState();
 
-    Timer(const Duration(seconds: 10), () {
+    Timer(const Duration(seconds: 6), () {
       if (mounted) {
         Navigator.pushReplacementNamed(context, "/warning");
       }
